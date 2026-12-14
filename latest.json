@@ -1,11 +1,11 @@
 {
-  "version": "0.3.6",
-  "notes": "上皿天平指針改朝上；記錄自動變橡皮擦的原因；回報問題新增「寫字變成橡皮擦」",
-  "pub_date": "2026-12-14T13:12:22Z",
+  "version": "0.3.7",
+  "notes": "短斜線不再被改成點；筆面板開著時點旁邊空白處可直接寫；圓改成從一邊拉到另一邊",
+  "pub_date": "2026-12-14T13:47:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXFhQ2gxRitFL09CVTY0d1NCSDloMmp2NWJaNFFBSkxkNDU1ZkJ0MXoxeUVmeHJvL003SEo2MThidENiTkdZdWtnY2lTb1VVSjI4YW5YZEtPTjNpNkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjUzOTQyCWZpbGU655m95p2/XzAuMy42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNgptZHg1UjJOc2RPRVNlNmxKRnRUTGNMcDBYUDcrWTkxQkNMMFdEWUV6cWJqaGx1dzk5WUVOenVLZjBHQis2czM5MU5na280WWZBZnQ3RDRhcGtrTVhDdz09Cg==",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.6_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWpLMnNwSU45R0ltTjJkQnpGeW5pSkVGU2F5U1FXMlZPcFJmMDdUendWVXFuNnNSQllLcG5DczVyKzJ4RzJiNWx2dXpuY01oWmorT1VMOFplYzhQaVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2MDI3CWZpbGU655m95p2/XzAuMy43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNwp2V1FtZlFLMTh5RXNmZi9jK0F6cDZyNWRDQlFaanN2MXZtYVBvenJ4c2tLM2dPdld6VFZxaWVMTUN6c3U5R04xTlhhZURJTHhRcTdzTExKNUszdEZEZz09Cg==",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.7_setup.exe"
     }
   }
 }
