@@ -1,11 +1,11 @@
 {
-  "version": "0.3.7",
-  "notes": "短斜線不再被改成點；筆面板開著時點旁邊空白處可直接寫；圓改成從一邊拉到另一邊",
-  "pub_date": "2026-12-14T13:47:07Z",
+  "version": "0.3.8",
+  "notes": "改名李萬互動白板、新圖示；工具列分區重排；便利貼（可換顏色、聯絡簿）；國字注音格；聚光燈光芒；遮幕左右；計時器五種鈴聲",
+  "pub_date": "2026-12-14T14:58:39Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWpLMnNwSU45R0ltTjJkQnpGeW5pSkVGU2F5U1FXMlZPcFJmMDdUendWVXFuNnNSQllLcG5DczVyKzJ4RzJiNWx2dXpuY01oWmorT1VMOFplYzhQaVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2MDI3CWZpbGU655m95p2/XzAuMy43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNwp2V1FtZlFLMTh5RXNmZi9jK0F6cDZyNWRDQlFaanN2MXZtYVBvenJ4c2tLM2dPdld6VFZxaWVMTUN6c3U5R04xTlhhZURJTHhRcTdzTExKNUszdEZEZz09Cg==",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.7_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWdUUTNJWTBJWUVWVGE2d0EyQm9RTFlBSUprcWc3S1VOcG0vbHdSYUhRd0JtZWhIM0dtcWhUd0pRK1FmUmx3MG9CcFJEQ0l4bG55MGE5V0N0bTdIeGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYwMzE5CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuOAo5R1AydklsSUgxWjQ3OWFFU1JiTlZVdnJqM2hoS0JrUXFWamQzUnBHYzJETDhJV2ZMaDNHM1ZlbHl4Vzl0cUUzSGYrWGhxOVI3Sm9OVWMxM1VMT0hBdz09Cg==",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.8_setup.exe"
     }
   }
 }
