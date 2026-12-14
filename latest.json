@@ -1,11 +1,11 @@
 {
-  "version": "0.3.3",
-  "notes": "新增理化元件（器材、光學、力學、電磁、波動、化學共 9 個分頁）；選取可以旋轉",
-  "pub_date": "2026-12-14T09:52:38Z",
+  "version": "0.3.4",
+  "notes": "教學工具新增天平（砝碼、游碼、會傾斜）與量筒（加水、放物體水面上升）；換上真實感器材圖與新圖示",
+  "pub_date": "2026-12-14T10:06:27Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXFURFZVcEJPQ1BWcE1OSlJlalgwczA2VlRza0hEaEgxeE5VV3hDcndUMis3dE1MV2xRYzRpQU5QaXcwVG52Vk5ySzRTZmlVeHpMUzhaNHJ0V1NuVXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQxOTU4CWZpbGU655m95p2/XzAuMy4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMwp0VHYyUWJxK3dmRVAveUFtQmN4MUozdmMxWGxFd1YvYm5QWjgzMjhnb1FINmE1d2FBUnl0V0w0YzFNSkgyYXFtMERPdldldmI0L3dLbnhnSHJZZG9CQT09Cg==",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.3_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWhXUDRFckFPd1E5aWZxRW1PZFVsbTBWYWs1cDkzdElpMGl0bVo3VTd1ekFnQzRleFA5Z1pVTFJNNjdrekxVM1lxU2toS1FzMXkycW9GcmJRc0xEMkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQyNzg3CWZpbGU655m95p2/XzAuMy40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNAoxOGpaRkprcGRtZmZKQ0hEU290aUZhZm5jVk8vOC9MOEd1c1pYbll2WTlLOVdMMkFKRVFhWlVDNklEbXU4c092YzJDSFFxdmQxUVNDT0hJalRwYXRCZz09Cg==",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.4_setup.exe"
     }
   }
 }
