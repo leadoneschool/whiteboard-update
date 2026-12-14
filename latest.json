@@ -1,11 +1,11 @@
 {
-  "version": "0.3.4",
-  "notes": "教學工具新增天平（砝碼、游碼、會傾斜）與量筒（加水、放物體水面上升）；換上真實感器材圖與新圖示",
-  "pub_date": "2026-12-14T10:06:27Z",
+  "version": "0.3.5",
+  "notes": "新增自動回報：記錄錯誤與觸控狀況、更多面板加「回報問題」",
+  "pub_date": "2026-12-14T12:29:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWhXUDRFckFPd1E5aWZxRW1PZFVsbTBWYWs1cDkzdElpMGl0bVo3VTd1ekFnQzRleFA5Z1pVTFJNNjdrekxVM1lxU2toS1FzMXkycW9GcmJRc0xEMkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQyNzg3CWZpbGU655m95p2/XzAuMy40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNAoxOGpaRkprcGRtZmZKQ0hEU290aUZhZm5jVk8vOC9MOEd1c1pYbll2WTlLOVdMMkFKRVFhWlVDNklEbXU4c092YzJDSFFxdmQxUVNDT0hJalRwYXRCZz09Cg==",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.4_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWoycXVhYnlub084aStVMzk1ZU9sanlhNE4yM3RZMjF4dkNRM2RicVBMWHdUanZpblAzT0w3eHp1bE1XdEgrUjdkVmt0Ym5JMmZlQWdZODJlYUVXUGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjUxMzk1CWZpbGU655m95p2/XzAuMy41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNQpyaFRtQnhKRmJwczIvUHYyVFloVXJ3V3JFcGdQdG9uczl4cTl0M3hjaDJFbTZuNVN4N21tU3FDNnU2VmZTUjJTUXlLcmE4U2dTZ1V4d2xMWm1WRktDZz09Cg==",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.5_setup.exe"
     }
   }
 }
