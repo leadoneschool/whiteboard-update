@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1",
-  "notes": "測試自動更新（內容與 0.2.0 相同）",
-  "pub_date": "2026-12-14T07:38:52Z",
+  "version": "0.3.0",
+  "notes": "改成透明層：直接在電腦開的 PDF、簡報上寫，按「白板」才變全白。新增圖形 36 種、直尺、三角板、量角器、圓規、雷射筆、聚光燈、遮幕、計時器、抽籤。新的圖示與外觀。",
+  "pub_date": "2026-12-14T08:31:46Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWdMdXBDN3FXS0FPSFI3UVNxeVdIR1FLd2RNbG5HWkZBR29ONnE5RFJROUhNVHhtd08rcmNmWWxjZDRudUVxUHpoNmQ4TmlsWWM3RTA0L3VycGxUQ0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjMzOTMyCWZpbGU655m95p2/XzAuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMQpJVkYyellWL2RZMXN1eHNsK3hUSVNLNVRiWktmTFI1ZjhUM3o3QnhIQmdaYm81NVVMV0ZCY3VhajBlMGdLMUQ1bmVTT0RuZG9XUnhQSVF5S0puR2ZEQT09Cg==",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.2.1_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXJKRENjc2ticTdMUFBoTHE0SDVmSEtBTVcwbnI0VXpVR2RxbnpOR3Q4ZzQxNlk0S2pON1dvMGhoZUpad2U4dXJMTWRmNkJ0a0g0cUtDc0prbVdBdGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM3MTA2CWZpbGU655m95p2/XzAuMy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMAo5bWU4QUlrdFJLUFZKSFpFUWN0NHZDR1Q5WndqUVFQUU9laXBjVldTQ3JxNkcrU0t0U3pmSXBuWnltZ2dLUTRGY3VWeENkaU5maXVKRmJHaHhuUzdCQT09Cg==",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.0_setup.exe"
     }
   }
 }
