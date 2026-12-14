@@ -1,11 +1,11 @@
 {
-  "version": "0.3.8",
-  "notes": "改名李萬互動白板、新圖示；工具列分區重排；便利貼（可換顏色、聯絡簿）；國字注音格；聚光燈光芒；遮幕左右；計時器五種鈴聲",
-  "pub_date": "2026-12-14T14:58:39Z",
+  "version": "0.3.9",
+  "notes": "筆跡改存檔案；光筆模式；便利貼保留；768 高工具列一欄；頁面插頁；稿紙、四線格、田字格；放大鏡；另存 PDF；實驗器材圖庫",
+  "pub_date": "2026-12-14T23:13:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWdUUTNJWTBJWUVWVGE2d0EyQm9RTFlBSUprcWc3S1VOcG0vbHdSYUhRd0JtZWhIM0dtcWhUd0pRK1FmUmx3MG9CcFJEQ0l4bG55MGE5V0N0bTdIeGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYwMzE5CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuOAo5R1AydklsSUgxWjQ3OWFFU1JiTlZVdnJqM2hoS0JrUXFWamQzUnBHYzJETDhJV2ZMaDNHM1ZlbHl4Vzl0cUUzSGYrWGhxOVI3Sm9OVWMxM1VMT0hBdz09Cg==",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.8_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWpiS3EyVTZLS2VjTlhvVXdDWWpzRTJYT3dDN2lFajkrT1dvV0FkSkRadEdhTFZwa1ZkM3htZmRjNnlGMno2WE80ak12dHRvSVFwc0ZqQVFsUFZRWVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjg5OTkxCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuOQpPdzBKTzBlUFo2MnlaNDVPbGNRVXk4UHU5cTUybGoxNm80RmJHbVNoK0xLM3NBSUNtcVBabkNZVEk3SVZmVjFsakFOZjNEMXdkTVdyai80Q0VDSUFCdz09Cg==",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.9_setup.exe"
     }
   }
 }
