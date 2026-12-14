@@ -1,11 +1,11 @@
 {
-  "version": "0.3.5",
-  "notes": "新增自動回報：記錄錯誤與觸控狀況、更多面板加「回報問題」",
-  "pub_date": "2026-12-14T12:29:55Z",
+  "version": "0.3.6",
+  "notes": "上皿天平指針改朝上；記錄自動變橡皮擦的原因；回報問題新增「寫字變成橡皮擦」",
+  "pub_date": "2026-12-14T13:12:22Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWoycXVhYnlub084aStVMzk1ZU9sanlhNE4yM3RZMjF4dkNRM2RicVBMWHdUanZpblAzT0w3eHp1bE1XdEgrUjdkVmt0Ym5JMmZlQWdZODJlYUVXUGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjUxMzk1CWZpbGU655m95p2/XzAuMy41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNQpyaFRtQnhKRmJwczIvUHYyVFloVXJ3V3JFcGdQdG9uczl4cTl0M3hjaDJFbTZuNVN4N21tU3FDNnU2VmZTUjJTUXlLcmE4U2dTZ1V4d2xMWm1WRktDZz09Cg==",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.5_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXFhQ2gxRitFL09CVTY0d1NCSDloMmp2NWJaNFFBSkxkNDU1ZkJ0MXoxeUVmeHJvL003SEo2MThidENiTkdZdWtnY2lTb1VVSjI4YW5YZEtPTjNpNkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjUzOTQyCWZpbGU655m95p2/XzAuMy42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNgptZHg1UjJOc2RPRVNlNmxKRnRUTGNMcDBYUDcrWTkxQkNMMFdEWUV6cWJqaGx1dzk5WUVOenVLZjBHQis2czM5MU5na280WWZBZnQ3RDRhcGtrTVhDdz09Cg==",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.6_setup.exe"
     }
   }
 }
