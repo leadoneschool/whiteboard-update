@@ -1,11 +1,11 @@
 {
-  "version": "0.3.1",
-  "notes": "圖形面板改成分頁＋實際圖形縮圖；方格可調列數行數、線段圖可調段數；白板頁面可刪除；新增「選取」（圈選或拖框，可移動、縮放、複製、刪除）；工具列加「關閉」。",
-  "pub_date": "2026-12-14T08:49:51Z",
+  "version": "0.3.2",
+  "notes": "筆 20 色＋自訂、粗細編號；白板背景（白板、黑板、橫線、十字格、方格）與刪除此頁；更多面板精簡；工具列可調透明、放下方變短；圖形不再被修圓（燒杯）；電路符號：燈泡、安培計、伏特計、電阻、開關；計時器常用分鐘與數字鍵盤。",
+  "pub_date": "2026-12-14T09:18:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXU2YjlhUVA4YnlhWW1RNCt4T3F6MGtwd0w2SUJleGFOVjFQYWJKL0p1VzJrbFl5QTdRT2p4WWd3eVJ1dTVZZkNYdDJwZkMyd09vVVBtT1hLTmdOL0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM4MTkwCWZpbGU655m95p2/XzAuMy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMQpOOFQ4T2ZZS00renU3dDRhTGxxNUs4QWoxVjBKcW1lUFBDUUhZQjVtejNFWXYyamg4WXY0OGlIVlo1Y2k5Y3YwaEwzdkNlQzROQm0wUnVRcWU4Q3dCZz09Cg==",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.1_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXUxcml2L1dIOXFRYlMxb09qMmg1amI5aVpHWVBlVmNIT1VMRnA3aUJncytHRHpRalA1ZU0vNExWQTFqcHQvTDBCbEdlZGZWTXZYMGI1UW01YW95cndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM5OTEzCWZpbGU655m95p2/XzAuMy4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMgoyM1AwbUJNQTYrTVppTDF2MWw4T3ZHbVIxZEVBZjZGTCtsYWFubVBYc0dQakw3V1lCSEVYZUVadWVIM0tZcE9tTnZUOXdTNmpDUFFpdkRIT3Jaa2dCQT09Cg==",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.2_setup.exe"
     }
   }
 }
