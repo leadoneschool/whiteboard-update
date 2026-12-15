@@ -1,11 +1,11 @@
 {
-  "version": "0.3.9",
-  "notes": "筆跡改存檔案；光筆模式；便利貼保留；768 高工具列一欄；頁面插頁；稿紙、四線格、田字格；放大鏡；另存 PDF；實驗器材圖庫",
-  "pub_date": "2026-12-14T23:13:11Z",
+  "version": "0.3.10",
+  "notes": "理化實驗：電表改成三量程（安培計 50mA／500mA／5A、伏特計 3／15／300V）；驗電器、滑輪換新圖；新增光學實驗（凸透鏡成像、凹透鏡、反射、折射）；停住變圖形與筆跡修飾",
+  "pub_date": "2026-12-15T08:45:43Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWpiS3EyVTZLS2VjTlhvVXdDWWpzRTJYT3dDN2lFajkrT1dvV0FkSkRadEdhTFZwa1ZkM3htZmRjNnlGMno2WE80ak12dHRvSVFwc0ZqQVFsUFZRWVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjg5OTkxCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuOQpPdzBKTzBlUFo2MnlaNDVPbGNRVXk4UHU5cTUybGoxNm80RmJHbVNoK0xLM3NBSUNtcVBabkNZVEk3SVZmVjFsakFOZjNEMXdkTVdyai80Q0VDSUFCdz09Cg==",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.9_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXZ4eVhnWXdKMFE0eVRjQkVEUTZOa2o3bk1GZnY3emtBUmhlaTZYenRCY20zU05ieHlSS0c3VGpXMTJRbG5vZlBOazVQQkNaaVQ0ZmorWjRqUzhSOHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI0MzQzCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjEwCnpXTlNxZGsxRmt3alk1bmU4blNEMkZlWTgrSk16cmxiVTV5UTA1QWFpTkgwYnovLzlEa2RMSldKU2hSUDZsNy9MdVd3SElpM0E5YUd3a1Z2ZlF0aUJ3PT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.10_setup.exe"
     }
   }
 }
