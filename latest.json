@@ -1,11 +1,11 @@
 {
-  "version": "0.3.10",
-  "notes": "理化實驗：電表改成三量程（安培計 50mA／500mA／5A、伏特計 3／15／300V）；驗電器、滑輪換新圖；新增光學實驗（凸透鏡成像、凹透鏡、反射、折射）；停住變圖形與筆跡修飾",
-  "pub_date": "2026-12-15T08:45:43Z",
+  "version": "0.3.11",
+  "notes": "教學工具面板點一個就自動關閉；工具列可以拖動（左右兩旁上下移動、下方左右移動，拖到哪一邊就換到那一邊）",
+  "pub_date": "2026-12-15T09:01:41Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXZ4eVhnWXdKMFE0eVRjQkVEUTZOa2o3bk1GZnY3emtBUmhlaTZYenRCY20zU05ieHlSS0c3VGpXMTJRbG5vZlBOazVQQkNaaVQ0ZmorWjRqUzhSOHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI0MzQzCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjEwCnpXTlNxZGsxRmt3alk1bmU4blNEMkZlWTgrSk16cmxiVTV5UTA1QWFpTkgwYnovLzlEa2RMSldKU2hSUDZsNy9MdVd3SElpM0E5YUd3a1Z2ZlF0aUJ3PT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.10_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWw4T2VzbTVyMEN1SkhpVXRqaE5FaTRONW0yYVpaazBsa2N2aUxLREw2TFJkTnVteTVpU1FlcGR5TGdlOTkxQTcxbm40V2NvbDNLbVByZWQ5cU05a3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI1MzAxCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjExCk16V3YySkFaYzNpMVRIeUpjVDA2ZkRHckhGUlZBMjNWaDZidEZQOFVCanJod2NGb3NhVXlZMXJxQnZlbGUxRWtPbFQzUFJQYTlXalIweWEvL0hmTUN3PT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.11_setup.exe"
     }
   }
 }
