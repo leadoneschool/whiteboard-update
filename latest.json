@@ -1,11 +1,11 @@
 {
-  "version": "0.3.11",
-  "notes": "教學工具面板點一個就自動關閉；工具列可以拖動（左右兩旁上下移動、下方左右移動，拖到哪一邊就換到那一邊）",
-  "pub_date": "2026-12-15T09:01:41Z",
+  "version": "0.3.12",
+  "notes": "計時器重做：修好時間到不會響（鈴聲會一直響到按停止）；倒數／碼錶分開、分秒上下箭頭、點數字直接輸入、常用時間 1～80 分",
+  "pub_date": "2026-12-15T09:40:43Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWw4T2VzbTVyMEN1SkhpVXRqaE5FaTRONW0yYVpaazBsa2N2aUxLREw2TFJkTnVteTVpU1FlcGR5TGdlOTkxQTcxbm40V2NvbDNLbVByZWQ5cU05a3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI1MzAxCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjExCk16V3YySkFaYzNpMVRIeUpjVDA2ZkRHckhGUlZBMjNWaDZidEZQOFVCanJod2NGb3NhVXlZMXJxQnZlbGUxRWtPbFQzUFJQYTlXalIweWEvL0hmTUN3PT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.11_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWhHZnFuYitnM1k4aVhJeThNZXlOSitJME5EWnJzTDVVVUFVZzlyZHBtWnI5OGJta2xyZGdmdCsweWFzR01hMUZrTVF0bmN2dnRFczV0eHplcEt6dXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI3NjQyCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjEyCmZSOWlWQlJVUFZidHllOXNqUDA5SDg3dncwTHdhc05jWTFLUjVrQ254bmdVb0pybXdVN3lrYjdWV1g4WGJqT2FsQUdzT2tiVXhEQ3Z5dVJuRVpKeEJ3PT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.12_setup.exe"
     }
   }
 }
