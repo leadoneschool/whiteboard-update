@@ -1,11 +1,11 @@
 {
-  "version": "0.3.14",
-  "notes": "開著的時候每 30 分鐘檢查更新；更新視窗會一直留著，按「現在更新」或「下次再說」才關",
-  "pub_date": "2026-12-16T07:33:57Z",
+  "version": "0.3.15",
+  "notes": "沒人在用的時候自動更新（剛打開或 10 分鐘沒碰、沒開計時器和教學工具）",
+  "pub_date": "2026-12-16T07:37:57Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXY5R0FBMG9GV2pYN3FoVy9Tc01JYmlhUlJKS3ZVUW53aVlrOXlXaForMmpVdGcxZ1kySmRMd2JiQU4wZDhZMU5kRlJTOUJacWZWUTNzSUdiT25rRHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA2NDM3CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjE0ClozakY5UXAwVncvdTVTV0xWQm1OQkRlRGs2MGhqVGw1aGZkZllmV0N4WE03NWdRYnFkQWNKc09RTXMrc2JHNXZvL3o4bUdwa1VXdXkrT3ptRVpFc0R3PT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.14_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcW56c3ZtR25UWjQzVEh1Q2ZqeThmUUZTU1pNemtUcVZFMGNXRlFiRTd3NkRiMEJDcGlqNXoyWVBTL3NJbFl3eGhleXA5N3l4cTVrSWpRTEpGYm5XSUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA2Njc3CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjE1CmNBa1hyRWw0VFFQbTQ5dlJtZEVjME55bUM4M3AzUzd2QVFCNjB0NWtUM2FEZW5QM0hlUU93UFA0ZUtsb25CYlMyT1JXR1FRZlJUbUlOVDVPQlo3N0J3PT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.15_setup.exe"
     }
   }
 }
