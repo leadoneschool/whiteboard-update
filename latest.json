@@ -1,11 +1,11 @@
 {
-  "version": "0.3.15",
-  "notes": "沒人在用的時候自動更新（剛打開或 10 分鐘沒碰、沒開計時器和教學工具）",
-  "pub_date": "2026-12-16T07:37:57Z",
+  "version": "0.3.16",
+  "notes": "國字注音格恢復：拉多寬格子就多大、拉多長就幾格",
+  "pub_date": "2026-12-16T07:59:44Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcW56c3ZtR25UWjQzVEh1Q2ZqeThmUUZTU1pNemtUcVZFMGNXRlFiRTd3NkRiMEJDcGlqNXoyWVBTL3NJbFl3eGhleXA5N3l4cTVrSWpRTEpGYm5XSUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA2Njc3CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjE1CmNBa1hyRWw0VFFQbTQ5dlJtZEVjME55bUM4M3AzUzd2QVFCNjB0NWtUM2FEZW5QM0hlUU93UFA0ZUtsb25CYlMyT1JXR1FRZlJUbUlOVDVPQlo3N0J3PT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.15_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWdickFWK3lMdS9HRGlUVVk0SjNQaDFkZU0rOENzYmppYmYzQWsyQVhzdFFEYytJei9CbWpUaWd2S2xoS0tVdVEybDBhUkhUeXVabVgzSWFiSUtrSEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA3OTgzCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjE2CndJK21CUUM4bmU3QTBRTHlUMUt4VUlqRmNtRkF0UnJHN2w2TVdDTUMrSUFIZU5RZ3hoWEl6QzkyTEt1UUF2aC9xWVYzUkplZitZclFPQ1RjeTNlVkRRPT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.16_setup.exe"
     }
   }
 }
