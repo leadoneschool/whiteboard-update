@@ -1,11 +1,11 @@
 {
-  "version": "0.3.18",
-  "notes": "抽籤可以直接點選點名系統的班級（今天的課在最上面）",
-  "pub_date": "2026-12-16T08:23:35Z",
+  "version": "0.3.19",
+  "notes": "抽籤的點名系統不用先開點名頁，直接點班級",
+  "pub_date": "2026-12-16T08:37:39Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcW5jTmtnUG9IYjJqYitqb0FGS2lQS2JhTjE2aHpiWldGWDU2NnZzRy9HM3ZFclh6dW9ESVdIcGYrd2NCQk1VdFI5dHdWOWhKdkd1cjBzVVNucEVKTWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA5NDE1CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjE4Ck1NWm1TRTJwejQxL3QvTTI4d21mZUFYVjU1bTM1R0JtK0pGWmhVNm1ENGs5Y2ZseXpRc0dJWnRqcWxOZThGdXlkTTRmQnpPSkl6K1pibXErNmtUUEJRPT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.18_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWtBVzdsZ3hRUDF4aEI1c2cvSXpncWE4VXlIazlKYXphRjJmdmJ4OUcweTN4WGZXQk14U05NR3F3aWFaVDd0N2Q5NUVVeGJRZXA0YW9VR0VFZVdJRVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwMjU4CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjE5CmtBTDBrbEVKUmk1RzI4c3l3ZGhZRjIvTkRZeGNaVFFLb1lPYmZRcHJueVdvZHREaTh5OXhnSUhLRVF6T0RzU2FvMDFMZlMzc3NsVjN1Q0xPU0ExZkFBPT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.19_setup.exe"
     }
   }
 }
