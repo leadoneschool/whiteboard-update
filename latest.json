@@ -1,11 +1,11 @@
 {
-  "version": "0.3.17",
-  "notes": "抽籤新增轉盤（自訂名單、多班級）、點名表，並可直接使用成績點名系統選好的班級名單",
-  "pub_date": "2026-12-16T08:15:55Z",
+  "version": "0.3.18",
+  "notes": "抽籤可以直接點選點名系統的班級（今天的課在最上面）",
+  "pub_date": "2026-12-16T08:23:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWl0eGVIb3krRzRHcllUSGlOWkkwdmhWelh4UG4zYll3S09rRWFTR3B1WHRaNHo0NFZOQTRIbE1sd1ZIVmtBV1Z5b0ljTU9zWHB2S2FkY2phb1FXNEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA4OTU1CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjE3CkhzaHBPRFN1eEd4Z3c3bVBTdzg3V2pMM05wamlOZ3pvVzRvUFVaRFgzYWNtaS9MQW9tNTh6RHhRZ3lBZDVaY0UrT2tYanNQUDNEemdVWnIzQWZTT0NRPT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.17_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcW5jTmtnUG9IYjJqYitqb0FGS2lQS2JhTjE2aHpiWldGWDU2NnZzRy9HM3ZFclh6dW9ESVdIcGYrd2NCQk1VdFI5dHdWOWhKdkd1cjBzVVNucEVKTWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA5NDE1CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjE4Ck1NWm1TRTJwejQxL3QvTTI4d21mZUFYVjU1bTM1R0JtK0pGWmhVNm1ENGs5Y2ZseXpRc0dJWnRqcWxOZThGdXlkTTRmQnpPSkl6K1pibXErNmtUUEJRPT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.18_setup.exe"
     }
   }
 }
