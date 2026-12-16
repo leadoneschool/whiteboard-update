@@ -1,11 +1,11 @@
 {
-  "version": "0.3.12",
-  "notes": "計時器重做：修好時間到不會響（鈴聲會一直響到按停止）；倒數／碼錶分開、分秒上下箭頭、點數字直接輸入、常用時間 1～80 分",
-  "pub_date": "2026-12-15T09:40:43Z",
+  "version": "0.3.13",
+  "notes": "國字注音格搬到教學工具的國語區，格子有淡紅、淡黑、淡藍三色",
+  "pub_date": "2026-12-16T07:23:28Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWhHZnFuYitnM1k4aVhJeThNZXlOSitJME5EWnJzTDVVVUFVZzlyZHBtWnI5OGJta2xyZGdmdCsweWFzR01hMUZrTVF0bmN2dnRFczV0eHplcEt6dXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI3NjQyCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjEyCmZSOWlWQlJVUFZidHllOXNqUDA5SDg3dncwTHdhc05jWTFLUjVrQ254bmdVb0pybXdVN3lrYjdWV1g4WGJqT2FsQUdzT2tiVXhEQ3Z5dVJuRVpKeEJ3PT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.12_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcW0vS3lNdW9FbCtBVnFFT0w5Ry9DNE9DV1E4bzc1L2ZpMFVmQzJsY3kzWlA2TXVPR1p3L3Z2eDBlNVpTa2N2ZHhmSTFHbHlRQkJudnJKbEhGWXp2VUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA1ODA4CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4xM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjEzCkpxSkp6ZnFKejRyWUYzOTZjSFBINSt3dFlmYm5IOXBFa3puVXc5R01JNVBqNzh0dTNjSURJOXlWMnVnSHpDanlVUnRnVnNPZVErNHVQM1U5dUczdUR3PT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.13_setup.exe"
     }
   }
 }
