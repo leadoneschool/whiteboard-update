@@ -1,11 +1,11 @@
 {
-  "version": "0.3.25",
-  "notes": "教學工具改成先選科目，再出現那一科的工具（會記住上次的科目）",
-  "pub_date": "2026-12-18T07:33:15Z",
+  "version": "0.3.26",
+  "notes": "器官圖改成拖曳配對（名稱卡拖到編號框，也可以先點名稱再點框），原本的翻開方式保留",
+  "pub_date": "2026-12-18T08:51:45Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcW14ZDhIRmlZY1d0TW5OTVFPcUtsL2xRTVJhaUIzeUFkVEt5N2I3bXBxK21iT1FWdXpwVEFqYWw3eVZ1d1VrYk42dnRqdUJjWGxhUWZLa3U4eGRnK0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTc5MTk1CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4yNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI1CkwvZXpha042OWo5OVQ5cWM3QjdxMm1md0V1WUpBY0xGTVVuK3Rkd25TYlh5ZHo2Y2tjYlBUZi8yTjVWLzlXSGs2L21kTTNNSkhwRkMrbG1tNXB3d0JBPT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.25_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXVhU3pQMHJ4OGJqdTlSZW14TVdOeEhMSkZ1N3dmdzU3TTJqZUx4blF4VE9hVmFnSkFSc1A1UThVeHVxWmFjUWJOd21HeFhsRUpzc0F1ZDdkV0gzVXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTgzOTA1CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4yNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI2CmpIY08xODZoTUEvbmM5azlhOHJ0RUc0azhMSFJkbSsrSjdhOUgyR2hiOUprR2Q4VEpaem5ha3RMSmJseU94NFd6UUtNTVdtTHNMWDd5MFJoVTN1b0JBPT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.26_setup.exe"
     }
   }
 }
