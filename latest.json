@@ -1,11 +1,11 @@
 {
-  "version": "0.3.23",
-  "notes": "新增生物區六個工具：反應時間（可調掉落速度、對照表、換算秒數、算平均）、視覺後像、呼吸模型、器官圖、神經傳導、血糖變化",
-  "pub_date": "2026-12-18T05:40:25Z",
+  "version": "0.3.24",
+  "notes": "白板和桌面共用筆跡；接尺實驗：整個螢幕拍都算、尺加長到 80 公分、延遲校正、音效",
+  "pub_date": "2026-12-18T07:28:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcW53SnJHdEhoR0MzL3k3UkswZ3Jhc2dGWUNUTFI5cVpVYlNKcTUvSERpZm9RVHVqT3h0SGp1SDMzSkRJWUMvS3VsMWx4M1JpMXRvOWNIVkR3K2Fqb1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTcyNDI1CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjIzClhDM05QeFdLK1duL3JDaVd0K3NQY0pFYnh0STh4ZEpoT2l3eGR3QWVaOG9kZXAwSlYvNlBLRkhESU5YQWNUL09NbTZMNkNEQlVXRTc4MERzQU5MeUFnPT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.23_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXVnR0ZuaWlGQ1ZhaDhRUDlkbGhuRlViazFwQzRDN0dSeHZnckxVRjBxS2JpNnpHVHE5bHlQRjFDUXpMNVh5ZGhDNWtjZlZKTXMzZktMNG8wY3dJY1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTc4ODg1CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI0CmdaQlJMcVN3TFo4UDBIRXZYMmgrY2pqU3FGeGhCZmxaQk9PcFJTb24yeit2RXgvOTZlaGk1Wk5lYndiUkVFZkNYVk9aY0c0dVQwOW1rcWZhdFhTVkJ3PT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.24_setup.exe"
     }
   }
 }
