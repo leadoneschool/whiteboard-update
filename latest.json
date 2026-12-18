@@ -1,11 +1,11 @@
 {
-  "version": "0.3.24",
-  "notes": "白板和桌面共用筆跡；接尺實驗：整個螢幕拍都算、尺加長到 80 公分、延遲校正、音效",
-  "pub_date": "2026-12-18T07:28:05Z",
+  "version": "0.3.25",
+  "notes": "教學工具改成先選科目，再出現那一科的工具（會記住上次的科目）",
+  "pub_date": "2026-12-18T07:33:15Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXVnR0ZuaWlGQ1ZhaDhRUDlkbGhuRlViazFwQzRDN0dSeHZnckxVRjBxS2JpNnpHVHE5bHlQRjFDUXpMNVh5ZGhDNWtjZlZKTXMzZktMNG8wY3dJY1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTc4ODg1CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI0CmdaQlJMcVN3TFo4UDBIRXZYMmgrY2pqU3FGeGhCZmxaQk9PcFJTb24yeit2RXgvOTZlaGk1Wk5lYndiUkVFZkNYVk9aY0c0dVQwOW1rcWZhdFhTVkJ3PT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.24_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcW14ZDhIRmlZY1d0TW5OTVFPcUtsL2xRTVJhaUIzeUFkVEt5N2I3bXBxK21iT1FWdXpwVEFqYWw3eVZ1d1VrYk42dnRqdUJjWGxhUWZLa3U4eGRnK0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTc5MTk1CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4yNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI1CkwvZXpha042OWo5OVQ5cWM3QjdxMm1md0V1WUpBY0xGTVVuK3Rkd25TYlh5ZHo2Y2tjYlBUZi8yTjVWLzlXSGs2L21kTTNNSkhwRkMrbG1tNXB3d0JBPT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.25_setup.exe"
     }
   }
 }
