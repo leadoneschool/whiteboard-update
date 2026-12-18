@@ -1,11 +1,11 @@
 {
-  "version": "0.3.22",
-  "notes": "國文人物改成獨立面板，只顯示頭像不寫名字",
-  "pub_date": "2026-12-16T12:16:02Z",
+  "version": "0.3.23",
+  "notes": "新增生物區六個工具：反應時間（可調掉落速度、對照表、換算秒數、算平均）、視覺後像、呼吸模型、器官圖、神經傳導、血糖變化",
+  "pub_date": "2026-12-18T05:40:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWplYnAwVGN4b2FON2hEY3N5bmFKUVFFazlFYy9vUTBOMThhUEE1eThXRDBXRnF2ZEdJZTJpU1BQU3UrOVYxYmV0WG8zL29CUFBoUmhjMFU0N1d0Y2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDIzMzYyCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4yMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjIyClZpRUIvTGRFN3BsaVRFMDJVT29IT0lIVTVmVCtKUjNQV2xOU081R20xeC9wU2FWT2sxLzA0d3p5VHROQ0RGdVRUK3AyYzRhblBIM2hSUGlPZjkrNERnPT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.22_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcW53SnJHdEhoR0MzL3k3UkswZ3Jhc2dGWUNUTFI5cVpVYlNKcTUvSERpZm9RVHVqT3h0SGp1SDMzSkRJWUMvS3VsMWx4M1JpMXRvOWNIVkR3K2Fqb1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTcyNDI1CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjIzClhDM05QeFdLK1duL3JDaVd0K3NQY0pFYnh0STh4ZEpoT2l3eGR3QWVaOG9kZXAwSlYvNlBLRkhESU5YQWNUL09NbTZMNkNEQlVXRTc4MERzQU5MeUFnPT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.23_setup.exe"
     }
   }
 }
