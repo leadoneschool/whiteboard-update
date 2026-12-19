@@ -1,11 +1,11 @@
 {
-  "version": "0.3.27",
-  "notes": "圖形的理化六類合成一個分頁；新增縱波、橫波與縱波、響度音調音色、繩波反射四個波動圖形",
-  "pub_date": "2026-12-18T10:09:33Z",
+  "version": "0.3.28",
+  "notes": "便利貼、聯絡簿可以用工具列清除（可復原）、橡皮擦、手掌、長按擦除",
+  "pub_date": "2026-12-19T05:20:13Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXZ1a0prNzA2OHlXNGpoelBhalVka2w5S1RHUXl6Ymk0TGJvMEJYdXExN1NidGd2U1ZqOEU5QllvRE9Xeld5V2tHQUNkMUhjN1kxeHVseTllWkd3Z0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg4NTcyCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4yN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI3CnA1QXptbU1zWDFheXQzcVVqSUY0UU1VOHU5ODFCU0NoTUJQT2RyTjJETm1DeEluTWdNclVwREJxZkdkblRtUWNtTUFZQ1Q1VXJ2TUh0dE92cVFweUNnPT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.27_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXVPR0hYeVVxTEVCdWNiK0o0R3FlRmJXNm5pbS9yUkdzamNNQjkrT2RrelJ1UjRpR2VUZG1NajFWMHE4WWdwc1dtQWo1aERMdXA4U2lrK3EzSzRFbWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU3NjEzCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4yOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI4CjJ5dFo1WEIxQVl4UWIrTnlaWHRveGdUQXN1aWZZZkMrWXlQK0NiNVFwN0t1dXVqczhmajQ5TTFROS9ONWVLUk5nV1E4V1E0WlVFSlJ5UmRYaGZUVENRPT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.28_setup.exe"
     }
   }
 }
