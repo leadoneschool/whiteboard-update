@@ -1,11 +1,11 @@
 {
-  "version": "0.3.28",
-  "notes": "便利貼、聯絡簿可以用工具列清除（可復原）、橡皮擦、手掌、長按擦除",
-  "pub_date": "2026-12-19T05:20:13Z",
+  "version": "0.3.29",
+  "notes": "擦除不再拖慢畫面；畫面卡住時自動放行滑鼠並重開；直線可以準確連到點",
+  "pub_date": "2026-12-23T09:27:02Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXVPR0hYeVVxTEVCdWNiK0o0R3FlRmJXNm5pbS9yUkdzamNNQjkrT2RrelJ1UjRpR2VUZG1NajFWMHE4WWdwc1dtQWo1aERMdXA4U2lrK3EzSzRFbWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU3NjEzCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4yOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI4CjJ5dFo1WEIxQVl4UWIrTnlaWHRveGdUQXN1aWZZZkMrWXlQK0NiNVFwN0t1dXVqczhmajQ5TTFROS9ONWVLUk5nV1E4V1E0WlVFSlJ5UmRYaGZUVENRPT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.28_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXR1WGdDUnZoTmNzNFFsOHRBeHlZTVdsK2RPNTV0R204b1BJcVpjb2F2SUFscU9oUmlCZFdkaGl1dW55UmRyMjZ6YmhMUGlDQTlnMWdoazhhdWsrYkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE4MDIxCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4yOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI5CmU4cGhQd2h3OVlqUnRqVXNYSTVMd3RuNjFVOXQ1L2VDeUtNTDZkdS9hRHNVa1NSYVV2aE9sbHQ1UDZrR3IvWjNqbXlGNllybElIQjE1MnVLVkw3SEJRPT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.29_setup.exe"
     }
   }
 }
