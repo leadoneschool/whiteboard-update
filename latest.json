@@ -1,11 +1,11 @@
 {
-  "version": "0.3.30",
-  "notes": "新功能：截題到白板、圖形填色、角度與等長等幾何標記、任意多邊形、函數圖形、分數條與分數圓、統計圖",
-  "pub_date": "2026-12-24T08:15:15Z",
+  "version": "0.3.31",
+  "notes": "截題後圖片可以直接拖曳、放大縮小；圖片和筆跡在桌面、白板共用；寫在圖片上的字會跟著圖片一起動",
+  "pub_date": "2026-12-24T08:46:48Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWhUa3p4OUtkQU9QK3BGSVd0ZE8rdmhZMXdncTRHSUd1NjYxSCtqWWtQWmNMaUxEYzRVeUo1RndjNnhyZzBvcDdLM3F3R1dkVlJRUWVMSGJVdDRreEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAwMTE0CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4zMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjMwCjBJRjI1cVdCZE50NklnSURUeUtobnFudDZOSHdNTVB2VnhMb2U5bzY0aTVOb0JnbmVlTTJFY1dPVWZWbmVsUFROME0vOFhaVzB4SS9ITU15KzJ2TUNBPT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.30_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcW9vMGVrV0ZYbklmdHN6V3NKMlFrTk5Pdno1V25HZWpZNXQ1YjVHOTdVaFNxZndOZFVyOUp3b0VRUTlPZXcrUitOeVFFbmNYRzVTaHdObzBxcUIvQ1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAyMDA3CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4zMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjMxCjFBZFpvRXdOV3YzOEJyY2g1K3lRYUtEdUlEa0lCOWNzNlhGQnhkM2ZmS2tUVS9SYlk5R0dyTDcrZ1U0NVI5eHFoRlltUlNPWThkYXAyZ3dtQ2E2aEFnPT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.31_setup.exe"
     }
   }
 }
