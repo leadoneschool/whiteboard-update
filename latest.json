@@ -1,11 +1,11 @@
 {
-  "version": "0.3.34",
-  "notes": "抽籤可以連續抽、可以縮小、可以臨時加試聽生；計時器鈴聲加大並連續響 1 分鐘",
-  "pub_date": "2026-12-28T17:06:31Z",
+  "version": "0.3.35",
+  "notes": "抽籤改成跑馬燈和轉盤，直接顯示名字；寫字更順；畫直線會貼齊原本的線",
+  "pub_date": "2026-12-28T17:23:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXVlN0JGdTZXbEVKNkpGcCtuMk51bkdlWHhNck5ycmF3V29IQUhnZ0xkZlEzdlRadlh4RWw0eXlaZVplTHFzMTRxRFVqTHgvbVIwbEdTZTRTV2hpcWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc3NTkxCWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4zNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjM0CmdXYzdhcHFDWTArenBKZ2hGeEg1ekhMY09wa2tFZVV4MmVsY2hrUmlkbHMrbFRQbGJOanNZMTUrb09FYy9NeHErNFR4cFVOaExEdUIxTVI4Rjk4c0RRPT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.34_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXIzRGVOdG5WcCtIcUhRelhVeThvd1pKeERvbUxjVDR2aWVsSVFLOUZFSE4xK3hCRDdPOGxURk9rU1I4UjNIYmEvUEJ2U3JuSE1CY1ErcStHTnBXTUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc4NjE3CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4zNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjM1ClpzTStTZ1RXM1BmSkIzdTN4VnJhRy9QY1BkZDRTUXhYaFVjQjA5SEE1MVQrdENmU2RZSk9VU216OUtjZWtWa2ZGNkQrNmZjak9Wd2ZVZ21pS2tTeEN3PT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.35_setup.exe"
     }
   }
 }
