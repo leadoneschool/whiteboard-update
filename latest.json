@@ -1,11 +1,11 @@
 {
-  "version": "0.3.40",
-  "notes": "回報問題可以直接手寫說明，寫好按「送出」；「更多」可以選白板與桌面「同步」或「不同步」",
-  "pub_date": "2026-12-30T13:13:28Z",
+  "version": "0.3.41",
+  "notes": "新增更新日記：「更多 → 更新日記」可以看每一版改了什麼；有沒看過的更新，「更多」會出現紅點",
+  "pub_date": "2026-12-30T14:13:27Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXRVQmQ3Z1hreVJadGlMTHVGb3UxcU1oUXRHbzFMVlY0SVExZHRFcmMzZmdmb3VjL1hFcVdTTGlsVENjU041UzkwdHAwckgzNGxLcVdycDg0c2l6Q1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM2NDA4CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy40MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQwCmdld1FhbzZmNGludldBNlNwVnRQR05QNEZNVk5lY3JNb0NaUm1yYVRrVFFWWmx1cCs2bGswa1VKbmpTdFd5MHB5K0E4YXlEYTRWd0NIakRvbE55MkF3PT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.40_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXFtMEMvdUd2cGdqSjZnRVNEemtxd3dRSXNTV0QvZitWMGZ6eFo4c0puTjFNM0lQeVJIazU3RWtjbnlUeWsxWnZ1OTNWSTdtNkcrSkVKL25OQTA5YVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQwMDA3CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy40MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQxCjlTM0Jmc0VBaXo3ZG5ZTGdPNkxvdUF6OWZPSmJiSDRNYTBld2Y5REdZaS8wc0VLRUc5VC9mN1IzYW9pRXZMbkVsV0dhSmxGRWFDTzhJU1R2K3J2akFBPT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.41_setup.exe"
     }
   }
 }
