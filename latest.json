@@ -1,11 +1,11 @@
 {
-  "version": "0.3.39",
-  "notes": "白板和桌面恢復共用筆跡：按「白板」「桌面」「游標」切換時，字都會留著；截題的那一頁只留在白板，不會蓋到 PDF；不想共用可以在「更多」關掉",
-  "pub_date": "2026-12-30T13:00:36Z",
+  "version": "0.3.40",
+  "notes": "回報問題可以直接手寫說明，寫好按「送出」；「更多」可以選白板與桌面「同步」或「不同步」",
+  "pub_date": "2026-12-30T13:13:28Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXFDa1JiVEpHMEVXQUNWNFB6NzdqN012dEdqaEdpdnNUNkZoYUF4eG96N0c3bU1kQ1duYmhjVjlNdmlyeUVkaTVOemF3UGtMUXIxNkk1WGhQN2NLT3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM1NjM2CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4zOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjM5CnJlSFZKaW9raVBYS2xnaU1mTXFwRzg1TXZrNGJ0Z0VzVkNxT1B6MkVEOWcvS1VqLzV2OTVSV1NLTG9xZk8xWFV4VEgyTitqM2N1aGJUTmxYTkw1Q0R3PT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.39_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXRVQmQ3Z1hreVJadGlMTHVGb3UxcU1oUXRHbzFMVlY0SVExZHRFcmMzZmdmb3VjL1hFcVdTTGlsVENjU041UzkwdHAwckgzNGxLcVdycDg0c2l6Q1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM2NDA4CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy40MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQwCmdld1FhbzZmNGludldBNlNwVnRQR05QNEZNVk5lY3JNb0NaUm1yYVRrVFFWWmx1cCs2bGswa1VKbmpTdFd5MHB5K0E4YXlEYTRWd0NIakRvbE55MkF3PT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.40_setup.exe"
     }
   }
 }
