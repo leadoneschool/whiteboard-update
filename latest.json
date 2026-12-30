@@ -1,11 +1,11 @@
 {
-  "version": "0.3.37",
-  "notes": "國文人物增加到 43 位（新增西施、項羽、諸葛亮、關羽、岳飛、媽祖和唐代詩人等）；新增「年齡代稱」34 張圖，點一下顯示代稱、注音和說明；說明卡片太長時會自動移到螢幕內",
-  "pub_date": "2026-12-30T12:09:17Z",
+  "version": "0.3.38",
+  "notes": "國文人物重畫 21 位、年齡代稱重畫 23 張，看圖更容易聯想；年齡代稱的面板只放圖，不顯示年齡；孟子的卡片改成魚與熊掌",
+  "pub_date": "2026-12-30T12:51:17Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcXYzSDRBSWtpR2NMaGxzNkJKR09jM05hMXhkZXZ0bkRveEtsL2s2eWJQWkkrOEE4dDJBZ3JJSzR0YjY0V3VyQWgzSUdOWkZidndhbUNzVmtENC82RndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjMyNTU3CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4zN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjM3CmdpOW1XM3dBQnFjQnN1VlA1aUpiRFFIMWFkTW9IZWJxQ3V4ejd0ejRnM2dnUHNzMVVzV2xDWUNNUjc3WFY5YmRnWVo1dTJzaUtJRmxBZkxMU3B3SERBPT0K",
-      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.37_setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaCtyNnBldERrcWwvTTRIckpJMi8rQ0Y1azZHUERqckJya2JTS2FXQW41QWZHelNBWHFaUzMyYVVaanRKZjZleTc2bGZ0MVh0c0N3c3hYbHhhR1dMVGhTR1FaTzZWMXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM1MDc3CWZpbGU65p2O6JCs5LqS5YuV55m95p2/XzAuMy4zOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjM4CmMxd3I5RDJHSnF1RFdFczBRcmNyTFRYY05UZDM0MnY0aXYrdkZjRk9LcHdWcDhhd2VEbVpwV1VzbDV1c2xlNkhJM2JPd0Uxek1lSVQvYXMwNUwyREJRPT0K",
+      "url": "https://leadoneschool.github.io/whiteboard-update/whiteboard_0.3.38_setup.exe"
     }
   }
 }
